@@ -1,0 +1,1 @@
+print("Olá, somos da terra")
